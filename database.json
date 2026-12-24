@@ -1,0 +1,24 @@
+{
+  "ownerName": "Samara/",
+  "botName": "MUFASA BOT",
+  "economia": {},
+  "registros": {},
+  "stock": [
+    "Ejemplo: Cuenta Netflix 1 mes - $50",
+    "Ejemplo: Spotify Premium - $35"
+  ],
+  "config": {
+    "bienvenida": false,
+    "despedida": false,
+    "antispam": false,
+    "antitoxico": false,
+    "antilink": false,
+    "antidelete": false,
+    "spamMax": 5,
+    "spamTiempo": 10,
+    "spamAccion": "advertir"
+  },
+  "silenciados": [],
+  "whitelist": [],
+  "blacklist": []
+}
